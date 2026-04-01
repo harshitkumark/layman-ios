@@ -1,0 +1,13 @@
+
+# API Keys — NEVER commit these
+Secrets.xcconfig
+Secrets.plist
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
