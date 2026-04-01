@@ -24,8 +24,13 @@ Layman is an iOS news reader that takes complex business and technology news and
 
 ## 📱 Screenshots
 
-> Add screenshots of each screen here:
-> Welcome → Auth → Home → Article Detail → Chat → Saved → Profile
+<p align="center">
+  <img src="Screenshots/ss1.png" width="30%" alt="Saved Screen">
+  <img src="Screenshots/ss2.png" width="30%" alt="Auth Screen">
+  <img src="Screenshots/ss3.png" width="30%" alt="Profile Screen">
+  <img src="Screenshots/ss4.png" width="30%" alt="Home Screen">
+  <img src="Screenshots/ss5.png" width="30%" alt="Welcome Screen">
+</p>
 
 ---
 
